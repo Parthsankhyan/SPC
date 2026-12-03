@@ -1,6 +1,6 @@
 /*
 1) Count Vowels, Consonants, Digits and Spaces (Character Array)
-\*
+*/
 #include <stdio.h>
 #include <ctype.h>
 int main()
