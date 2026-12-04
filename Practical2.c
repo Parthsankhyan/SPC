@@ -1,5 +1,5 @@
 /*
-  2) Frequency of Each Element
+   Frequency of Each Element
 */
 #include <stdio.h>
 int main()
